@@ -1,4 +1,4 @@
-def htmlcode(Bdt,bno,djl,qtyl,pl,tpl,gt,Bnm,Add,Gno):
+def htmlcode(Bdt,bno,djl,qtyl,pl,tpl,gt, Bnm):
   import datetime
   date = f"{Bdt: %d-%m-%Y}"
   billno = bno
@@ -31,7 +31,7 @@ def htmlcode(Bdt,bno,djl,qtyl,pl,tpl,gt,Bnm,Add,Gno):
   <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Invoice {billno} - Mukeshbhai Dhirubhai Devani</title>
+  <title>Invoice {billno} - Ashaben Mukesh Devani</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -118,8 +118,8 @@ def htmlcode(Bdt,bno,djl,qtyl,pl,tpl,gt,Bnm,Add,Gno):
 
     <div class="abs bar"></div>
 
-    <div class="abs name">MUKESHBHAI DHIRUBHAI DEVANI</div>
-    <div class="abs pan">PAN: AJCPD5391C</div>
+    <div class="abs name">ASHABEN MUKESH DEVANI</div>
+    <div class="abs pan">PAN: BDOPD6021L</div>
     <div class="abs addr">21, Swaminarayan Nagar, Savani, Nr. Gitanjali, Varachha, Surat - 395006</div>
     <div class="abs title">Invoice</div>
 
@@ -127,15 +127,15 @@ def htmlcode(Bdt,bno,djl,qtyl,pl,tpl,gt,Bnm,Add,Gno):
     <div class="abs lbl" style="left:462px;top:292px">Invoice #</div>
     <div class="abs lbl" style="left:566px;top:292px">Date</div>
 
-    <div class="abs val" style="left:128px;top:316px">{Bnm}</div>
+    <div class="abs val" style="left:128px;top:316px">MEERA GEMS</div>
     <div class="abs val" style="left:462px;top:316px">{billno}</div>
     <div class="abs val" style="left:566px;top:316px">{date}</div>
 
     <div class="abs lbl" style="left:128px;top:343px;font-size:13.5px">GSTN</div>
-    <div class="abs val" style="left:322px;top:343px">{Gno}</div>
+    <div class="abs val" style="left:322px;top:343px">24AAXFM9362Q1Z3</div>
 
     <div class="abs lbl" style="left:128px;top:364px;font-size:13.5px">ADDRESS</div>
-    <div class="abs val" style="left:128px;top:388px">{Add}</div>
+    <div class="abs val" style="left:128px;top:388px">PLOT 1 to 5, KOHNOOR INDUSTRIAL ESTATE, VARACHHA SURAT - 395006</div>
 
     <div class="abs divider"></div>
 
@@ -160,13 +160,13 @@ def htmlcode(Bdt,bno,djl,qtyl,pl,tpl,gt,Bnm,Add,Gno):
     <div class="abs line"></div>
 
     <div class="abs k" style="top:739px">NAME</div>
-    <div class="abs v" style="top:739px">MUKESHBHAI DHIRUBHAI DEVANI</div>
+    <div class="abs v" style="top:739px">ASHABEN MUKESH DEVANI</div>
     <div class="abs k" style="top:765px">BANK</div>
-    <div class="abs v" style="top:765px">BANK OF BARODA</div>
+    <div class="abs v" style="top:765px">UNION BANK</div>
     <div class="abs k" style="top:805px">A/C</div>
-    <div class="abs v" style="top:805px">93330100036205</div>
+    <div class="abs v" style="top:805px">316802010085348</div>
     <div class="abs k" style="top:831px">IFSC</div>
-    <div class="abs" style="left:190px;top:827px;font-size:11.5px;line-height:18px;color:#777">BARB0DBNVAR</div>
+    <div class="abs" style="left:190px;top:827px;font-size:11.5px;line-height:18px;color:#777">UBIN0531685</div>
 
     <div class="abs sl" style="top:739px">Subtotal</div>
     <div class="abs sv" style="top:739px">₹{Total:.2f}</div>
